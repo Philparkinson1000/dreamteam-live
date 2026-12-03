@@ -1,0 +1,1 @@
+var e=`https://dreamteam-gallery.dreamteam-love.workers.dev`;export{e as t};
